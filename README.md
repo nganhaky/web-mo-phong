@@ -1,4 +1,4 @@
-# Đề tài 01: Mô phỏng điều phối tiến trình CPU (Thuần C++)
+# Đề tài 01: Mô phỏng điều phối tiến trình CPU
 
 Bài tập lớn môn **Cấu trúc Dữ liệu và Giải thuật (CTDL & GT)** — **Đề tài 01: Mô phỏng điều phối tiến trình CPU**.
 Toàn bộ chương trình được viết **thuần C++, đơn giản, dễ đọc và comment rõ từng phần** trong **1 tệp nguồn duy nhất `main.cpp`** (`using namespace std;`, chỉ dùng đúng **5 thư viện cơ bản nhất**: `<iostream>`, `<fstream>`, `<iomanip>`, `<string>`, `<vector>` — không dùng thư viện hệ điều hành hay cấu trúc phức tạp, chạy thẳng trên Dev-C++, Code::Blocks, VS Code hoặc `g++`).
